@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/876771ee-51a7-4132-a1f2-a8936fbff4b7
 **在原装 ESP32 上运行的强化学习平衡控制器。**
 一个只有 1,796 个参数的神经网络，在笔记本 CPU 上用 MuJoCo 训练，让轮足机器人 **XGO-Rider2** 在它自己的主控板上站稳、听遥控、被推不倒。XGO-Rider2 厂家官方发布的开源项目。
 
-[安全须知](SAFETY.md) · [声明与来源](NOTICE.md) · [视频文件与素材署名](media/README.md)
+[安全须知](SAFETY.md) · [声明与来源](NOTICE.md) · [电机串口协议](docs/MOTOR_UART.md) · [视频文件与素材署名](media/README.md)
 
 ## 复制给智能体：复现与训练
 
